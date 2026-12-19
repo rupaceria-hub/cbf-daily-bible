@@ -1,0 +1,25 @@
+{
+  "name": "react-starter",
+  "private": true,
+  "dependencies": {
+    "@opentelemetry/api": ">=1.0.0",
+    "@supabase/supabase-js": "^2.120.1",
+    "@types/react": "19.3.4",
+    "lucide-react": "1.94.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "undefined": "0.1.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "react-scripts": "^5.0.1"
+  },
+  "browserslist": [
+    "defaults"
+  ]
+}
